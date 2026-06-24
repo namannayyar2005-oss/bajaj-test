@@ -11,7 +11,7 @@ function App() {
       .map(x => x.trim());
 
     const res = await fetch(
-      "http://localhost:3000/bfhl",
+      "https://bajaj-test-te2l.onrender.com",
       {
         method:"POST",
         headers:{
